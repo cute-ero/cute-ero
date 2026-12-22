@@ -1,19 +1,10 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/readme-dark.png">
-    <source media="(prefers-color-scheme: light)" srcset="assets/readme-light.png">
-    <img src="assets/readme-light.png" alt="Anubhav Joshi, Software Engineer (Applied AI, Backend and Distributed Systems)" width="840">
-  </picture>
-</p>
+**Anubhav Joshi** · Applied AI @ Precision Design & Engineering
 
-<p align="center">
-  <a href="https://breader.site">Breader</a> (<a href="https://github.com/anubhav-qt/breader">github</a>) ·
-  <a href="https://github.com/anubhav-qt/jello">Jello</a> ·
-  <a href="https://github.com/dodo-mojo/dodo">Dodo</a> ·
-  <a href="https://www.paribelle.in">PariBelle</a> (<a href="https://github.com/anubhav-qt/paribelle-web">github</a>, <a href="https://github.com/anubhav-qt/paribelle-backend">backend</a>, <a href="https://github.com/anubhav-qt/pom">pom</a>)
-</p>
+- [`breader`](https://github.com/anubhav-qt/breader) ([live](https://breader.site)) · e-reader for books, manga, and voices (`10k+ users`)
+- [`dodo`](https://github.com/dodo-mojo/dodo) · Mojo web framework with AI, GPU, and CV
+- [`jello`](https://github.com/anubhav-qt/jello) · Digital Audio Workstation (DAW) for producing production grade music
+- [`pom`](https://github.com/anubhav-qt/pom) · AI commerce suite and agent for [PariBelle](https://www.paribelle.in)
 
-<p align="center">
-  <a href="https://www.anubhav-qt.dev">anubhav-qt.dev</a> ·
-  <a href="https://linkedin.com/in/anubhav-qt">LinkedIn</a>
-</p>
+`Python` `TypeScript` `Rust` `C++` `Mojo` `PyTorch` `CUDA` `Triton` `OpenCV` `PostgreSQL` `Redis` `Docker` `Linux`
+
+[anubhav-qt.dev](https://www.anubhav-qt.dev) · [LinkedIn](https://linkedin.com/in/anubhav-qt)
